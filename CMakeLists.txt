@@ -8,7 +8,8 @@ if(ESP_PLATFORM)
     idf_component_register(
         SRCS ${YOBA_SOURCES}
         INCLUDE_DIRS src
-        REQUIRES ESP-IDF-BusHAL
+        REQUIRES
+	  		ESP-IDF-bus-HAL
     )
 
     target_compile_options(${COMPONENT_LIB} PUBLIC -std=gnu++26)
